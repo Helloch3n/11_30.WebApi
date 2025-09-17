@@ -1,0 +1,12 @@
+F:\.NET Practice\11_30\GeneralQuery.Domain\bin\Debug\net8.0\GeneralQuery.Domain.deps.json
+F:\.NET Practice\11_30\GeneralQuery.Domain\bin\Debug\net8.0\GeneralQuery.Domain.dll
+F:\.NET Practice\11_30\GeneralQuery.Domain\bin\Debug\net8.0\GeneralQuery.Domain.pdb
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.csproj.AssemblyReference.cache
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.AssemblyInfoInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.AssemblyInfo.cs
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.csproj.CoreCompileInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.dll
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\refint\GeneralQuery.Domain.dll
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\GeneralQuery.Domain.pdb
+F:\.NET Practice\11_30\GeneralQuery.Domain\obj\Debug\net8.0\ref\GeneralQuery.Domain.dll

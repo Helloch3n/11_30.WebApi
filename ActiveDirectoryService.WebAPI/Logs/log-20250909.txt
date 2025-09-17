@@ -1,0 +1,42 @@
+[2025-09-09 21:58:57 INF] 应用启动成功
+[2025-09-09 21:58:57 INF] Now listening on: https://localhost:7144
+[2025-09-09 21:58:57 INF] Now listening on: http://localhost:5242
+[2025-09-09 21:58:57 INF] Application started. Press Ctrl+C to shut down.
+[2025-09-09 21:58:57 INF] Hosting environment: Development
+[2025-09-09 21:58:57 INF] Content root path: F:\.NET Practice\11_30\ActiveDirectoryService.WebAPI
+[2025-09-09 21:59:01 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/index.html - null null
+[2025-09-09 21:59:02 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/index.html - 200 null text/html;charset=utf-8 328.286ms
+[2025-09-09 21:59:02 INF] Request starting HTTP/2 GET https://localhost:7144/_vs/browserLink - null null
+[2025-09-09 21:59:02 INF] Request starting HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - null null
+[2025-09-09 21:59:02 INF] Request finished HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - 200 16543 application/javascript; charset=utf-8 17.966ms
+[2025-09-09 21:59:02 INF] Request finished HTTP/2 GET https://localhost:7144/_vs/browserLink - 200 null text/javascript; charset=UTF-8 384.0979ms
+[2025-09-09 21:59:02 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - null null
+[2025-09-09 21:59:02 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.9042ms
+[2025-09-09 22:33:13 INF] 应用启动成功
+[2025-09-09 22:33:14 INF] Now listening on: https://localhost:7144
+[2025-09-09 22:33:14 INF] Now listening on: http://localhost:5242
+[2025-09-09 22:33:14 INF] Application started. Press Ctrl+C to shut down.
+[2025-09-09 22:33:14 INF] Hosting environment: Development
+[2025-09-09 22:33:14 INF] Content root path: F:\.NET Practice\11_30\ActiveDirectoryService.WebAPI
+[2025-09-09 22:33:51 INF] 应用启动成功
+[2025-09-09 22:33:51 INF] Now listening on: https://localhost:7144
+[2025-09-09 22:33:51 INF] Now listening on: http://localhost:5242
+[2025-09-09 22:33:51 INF] Application started. Press Ctrl+C to shut down.
+[2025-09-09 22:33:51 INF] Hosting environment: Development
+[2025-09-09 22:33:51 INF] Content root path: F:\.NET Practice\11_30\ActiveDirectoryService.WebAPI
+[2025-09-09 22:33:53 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/index.html - null null
+[2025-09-09 22:33:54 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/index.html - 200 null text/html;charset=utf-8 160.4037ms
+[2025-09-09 22:33:54 INF] Request starting HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - null null
+[2025-09-09 22:33:54 INF] Request finished HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - 200 16543 application/javascript; charset=utf-8 5.6513ms
+[2025-09-09 22:33:54 INF] Request starting HTTP/2 GET https://localhost:7144/_vs/browserLink - null null
+[2025-09-09 22:33:54 INF] Request finished HTTP/2 GET https://localhost:7144/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.7163ms
+[2025-09-09 22:33:54 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - null null
+[2025-09-09 22:33:54 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.0941ms
+[2025-09-09 22:34:04 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/index.html - null null
+[2025-09-09 22:34:04 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/index.html - 200 null text/html;charset=utf-8 24.1723ms
+[2025-09-09 22:34:04 INF] Request starting HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - null null
+[2025-09-09 22:34:04 INF] Request starting HTTP/2 GET https://localhost:7144/_vs/browserLink - null null
+[2025-09-09 22:34:04 INF] Request finished HTTP/2 GET https://localhost:7144/_framework/aspnetcore-browser-refresh.js - 200 16543 application/javascript; charset=utf-8 3.5137ms
+[2025-09-09 22:34:04 INF] Request finished HTTP/2 GET https://localhost:7144/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.3012ms
+[2025-09-09 22:34:04 INF] Request starting HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - null null
+[2025-09-09 22:34:04 INF] Request finished HTTP/2 GET https://localhost:7144/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.3425ms

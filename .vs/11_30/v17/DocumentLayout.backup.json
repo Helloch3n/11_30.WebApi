@@ -1,0 +1,497 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\.NET Practice\\11_30\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F148EFC-E8F2-446C-A130-4DAD41B04D07}|11_30.WebApi\\11_30.WebAPI.csproj|f:\\.net practice\\11_30\\11_30.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2F148EFC-E8F2-446C-A130-4DAD41B04D07}|11_30.WebApi\\11_30.WebAPI.csproj|solutionrelative:11_30.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F148EFC-E8F2-446C-A130-4DAD41B04D07}|11_30.WebApi\\11_30.WebAPI.csproj|f:\\.net practice\\11_30\\11_30.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2F148EFC-E8F2-446C-A130-4DAD41B04D07}|11_30.WebApi\\11_30.WebAPI.csproj|solutionrelative:11_30.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABB034C6-F5A3-4FDE-8009-50A5F5CC3AEF}|EjiaService.Application\\EjiaService.Application.csproj|f:\\.net practice\\11_30\\ejiaservice.application\\services\\ejiamessagepush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABB034C6-F5A3-4FDE-8009-50A5F5CC3AEF}|EjiaService.Application\\EjiaService.Application.csproj|solutionrelative:ejiaservice.application\\services\\ejiamessagepush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\repositories\\questionbankrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\repositories\\questionbankrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E307F17-62F3-44D4-A77E-07399B9AB361}|11_30.Application\\11_30.Application.csproj|f:\\.net practice\\11_30\\11_30.application\\services\\lxappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E307F17-62F3-44D4-A77E-07399B9AB361}|11_30.Application\\11_30.Application.csproj|solutionrelative:11_30.application\\services\\lxappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\configurations\\questionsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\configurations\\questionsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E307F17-62F3-44D4-A77E-07399B9AB361}|11_30.Application\\11_30.Application.csproj|f:\\.net practice\\11_30\\11_30.application\\services\\ejiaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E307F17-62F3-44D4-A77E-07399B9AB361}|11_30.Application\\11_30.Application.csproj|solutionrelative:11_30.application\\services\\ejiaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\configurations\\questionbankconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\configurations\\questionbankconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250914004010_mixquestionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250914004010_mixquestionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250914011159_mixquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250914011159_mixquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|f:\\.net practice\\11_30\\11_30.domain\\repositories\\iquestionbankrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|solutionrelative:11_30.domain\\repositories\\iquestionbankrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|f:\\.net practice\\11_30\\11_30.domain\\entities\\questionbank\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|solutionrelative:11_30.domain\\entities\\questionbank\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|f:\\.net practice\\11_30\\11_30.domain\\entities\\questionbank\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|solutionrelative:11_30.domain\\entities\\questionbank\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\external\\selenium\\seleniumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\external\\selenium\\seleniumservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\external\\selenium\\seleniumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\external\\selenium\\seleniumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|f:\\.net practice\\11_30\\11_30.domain\\entities\\questionbank\\questiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|solutionrelative:11_30.domain\\entities\\questionbank\\questiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250701065225_questionbank-add-property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250701065225_questionbank-add-property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250630023458_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250630023458_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250708011946_initpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250708011946_initpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF742CF0-9B44-4891-8A83-7056C99A0773}|GeneralQuery.Application\\GeneralQuery.Application.csproj|f:\\.net practice\\11_30\\generalquery.application\\services\\generalqueryappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF742CF0-9B44-4891-8A83-7056C99A0773}|GeneralQuery.Application\\GeneralQuery.Application.csproj|solutionrelative:generalquery.application\\services\\generalqueryappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134DE217-7D10-4CE6-B9E3-8739EB7DFAE7}|GeneralQuery.Infrastructure\\GeneralQuery.Infrastructure.csproj|f:\\.net practice\\11_30\\generalquery.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134DE217-7D10-4CE6-B9E3-8739EB7DFAE7}|GeneralQuery.Infrastructure\\GeneralQuery.Infrastructure.csproj|solutionrelative:generalquery.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134DE217-7D10-4CE6-B9E3-8739EB7DFAE7}|GeneralQuery.Infrastructure\\GeneralQuery.Infrastructure.csproj|f:\\.net practice\\11_30\\generalquery.infrastructure\\repositories\\generalquerytyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134DE217-7D10-4CE6-B9E3-8739EB7DFAE7}|GeneralQuery.Infrastructure\\GeneralQuery.Infrastructure.csproj|solutionrelative:generalquery.infrastructure\\repositories\\generalquerytyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|f:\\.net practice\\11_30\\generalquery.domain\\repositories\\igeneralquerytyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|solutionrelative:generalquery.domain\\repositories\\igeneralquerytyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|f:\\.net practice\\11_30\\generalquery.domain\\entities\\generalquery\\generalquerytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|solutionrelative:generalquery.domain\\entities\\generalquery\\generalquerytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|f:\\.net practice\\11_30\\generalquery.domain\\entities\\generalquery\\generalqueryaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DBFDF20-10DE-476D-8999-644A69CB4ED0}|GeneralQuery.Domain\\GeneralQuery.Domain.csproj|solutionrelative:generalquery.domain\\entities\\generalquery\\generalqueryaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|f:\\.net practice\\11_30\\11_30.domain\\services\\questionbankdomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{909A4C67-94A6-4934-A36A-5DD4722D4A5A}|11_30.Domain\\11_30.Domain.csproj|solutionrelative:11_30.domain\\services\\questionbankdomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|f:\\.net practice\\11_30\\11_30.infrastructure\\migrations\\20250914011322_mixquestion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012C742F-1EF7-4683-A090-33EA47429DFD}|11_30.Infrastructure\\11_30.Infrastructure.csproj|solutionrelative:11_30.infrastructure\\migrations\\20250914011322_mixquestion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EJiaMessagePush.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\EjiaService.Application\\Services\\EJiaMessagePush.cs",
+              "RelativeDocumentMoniker": "EjiaService.Application\\Services\\EJiaMessagePush.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\EjiaService.Application\\Services\\EJiaMessagePush.cs",
+              "RelativeToolTip": "EjiaService.Application\\Services\\EJiaMessagePush.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T02:17:07.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionsConfiguration.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Configurations\\QuestionsConfiguration.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Configurations\\QuestionsConfiguration.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Configurations\\QuestionsConfiguration.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Configurations\\QuestionsConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:10:07.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Question.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\Question.cs",
+              "RelativeDocumentMoniker": "11_30.Domain\\Entities\\QuestionBank\\Question.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\Question.cs",
+              "RelativeToolTip": "11_30.Domain\\Entities\\QuestionBank\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:03:31.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EJiaAppService.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Application\\Services\\EJiaAppService.cs",
+              "RelativeDocumentMoniker": "11_30.Application\\Services\\EJiaAppService.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Application\\Services\\EJiaAppService.cs",
+              "RelativeToolTip": "11_30.Application\\Services\\EJiaAppService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T23:42:40.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\UnitOfWork.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\UnitOfWork.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:08:13.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SeleniumService.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\External\\Selenium\\SeleniumService.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\External\\Selenium\\SeleniumService.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\External\\Selenium\\SeleniumService.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\External\\Selenium\\SeleniumService.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAIA1wKwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:18:38.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LxAppService.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Application\\Services\\LxAppService.cs",
+              "RelativeDocumentMoniker": "11_30.Application\\Services\\LxAppService.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Application\\Services\\LxAppService.cs",
+              "RelativeToolTip": "11_30.Application\\Services\\LxAppService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAawEMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T13:29:43.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuestionBankRepository.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Repositories\\QuestionBankRepository.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Repositories\\QuestionBankRepository.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Repositories\\QuestionBankRepository.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Repositories\\QuestionBankRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAD4vzAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:27:51.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250914004010_mixquestionbank.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914004010_mixquestionbank.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250914004010_mixquestionbank.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914004010_mixquestionbank.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250914004010_mixquestionbank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:40:10.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuestionType.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\QuestionType.cs",
+              "RelativeDocumentMoniker": "11_30.Domain\\Entities\\QuestionBank\\QuestionType.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\QuestionType.cs",
+              "RelativeToolTip": "11_30.Domain\\Entities\\QuestionBank\\QuestionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:48:52.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "11_30.WebApi\\appsettings.json",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.WebApi\\appsettings.json",
+              "RelativeToolTip": "11_30.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T14:26:24.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.WebApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "11_30.WebApi\\appsettings.Development.json",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.WebApi\\appsettings.Development.json",
+              "RelativeToolTip": "11_30.WebApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T14:26:24.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250914011322_mixquestion1.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914011322_mixquestion1.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250914011322_mixquestion1.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914011322_mixquestion1.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250914011322_mixquestion1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:13:22.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuestionBankConfiguration.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Configurations\\QuestionBankConfiguration.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Configurations\\QuestionBankConfiguration.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Configurations\\QuestionBankConfiguration.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Configurations\\QuestionBankConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:03:51.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250914011159_mixquestion.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914011159_mixquestion.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250914011159_mixquestion.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250914011159_mixquestion.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250914011159_mixquestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:11:59.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QuestionBank.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\QuestionBank.cs",
+              "RelativeDocumentMoniker": "11_30.Domain\\Entities\\QuestionBank\\QuestionBank.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Domain\\Entities\\QuestionBank\\QuestionBank.cs",
+              "RelativeToolTip": "11_30.Domain\\Entities\\QuestionBank\\QuestionBank.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:01:11.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IQuestionBankRepository.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Domain\\Repositories\\IQuestionBankRepository.cs",
+              "RelativeDocumentMoniker": "11_30.Domain\\Repositories\\IQuestionBankRepository.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Domain\\Repositories\\IQuestionBankRepository.cs",
+              "RelativeToolTip": "11_30.Domain\\Repositories\\IQuestionBankRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:02:13.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250701065225_questionbank-add-property.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250701065225_questionbank-add-property.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250701065225_questionbank-add-property.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250701065225_questionbank-add-property.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250701065225_questionbank-add-property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:09:42.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250630023458_InitDb.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250630023458_InitDb.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250630023458_InitDb.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250630023458_InitDb.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250630023458_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:09:43.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SeleniumHelper.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\External\\Selenium\\SeleniumHelper.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\External\\Selenium\\SeleniumHelper.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\External\\Selenium\\SeleniumHelper.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\External\\Selenium\\SeleniumHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:50:22.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250708011946_initpro.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250708011946_initpro.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\20250708011946_initpro.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\20250708011946_initpro.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\20250708011946_initpro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:09:44.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "11_30.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "11_30.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:11:56.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Infrastructure\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Infrastructure\\UnitOfWork.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Infrastructure\\UnitOfWork.cs",
+              "RelativeToolTip": "GeneralQuery.Infrastructure\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:07:35.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GeneralQueryTypeRepository.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Infrastructure\\Repositories\\GeneralQueryTypeRepository.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Infrastructure\\Repositories\\GeneralQueryTypeRepository.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Infrastructure\\Repositories\\GeneralQueryTypeRepository.cs",
+              "RelativeToolTip": "GeneralQuery.Infrastructure\\Repositories\\GeneralQueryTypeRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:05:18.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GeneralQueryType.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryType.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryType.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryType.cs",
+              "RelativeToolTip": "GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:03:32.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IGeneralQueryTypeRepository.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Repositories\\IGeneralQueryTypeRepository.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Domain\\Repositories\\IGeneralQueryTypeRepository.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Repositories\\IGeneralQueryTypeRepository.cs",
+              "RelativeToolTip": "GeneralQuery.Domain\\Repositories\\IGeneralQueryTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:03:07.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GeneralQueryAction.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryAction.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryAction.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryAction.cs",
+              "RelativeToolTip": "GeneralQuery.Domain\\Entities\\GeneralQuery\\GeneralQueryAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:03:02.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "QuestionBankDomainService.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\11_30.Domain\\Services\\QuestionBankDomainService.cs",
+              "RelativeDocumentMoniker": "11_30.Domain\\Services\\QuestionBankDomainService.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\11_30.Domain\\Services\\QuestionBankDomainService.cs",
+              "RelativeToolTip": "11_30.Domain\\Services\\QuestionBankDomainService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA5wBIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:28:49.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GeneralQueryAppService.cs",
+              "DocumentMoniker": "F:\\.NET Practice\\11_30\\GeneralQuery.Application\\Services\\GeneralQueryAppService.cs",
+              "RelativeDocumentMoniker": "GeneralQuery.Application\\Services\\GeneralQueryAppService.cs",
+              "ToolTip": "F:\\.NET Practice\\11_30\\GeneralQuery.Application\\Services\\GeneralQueryAppService.cs",
+              "RelativeToolTip": "GeneralQuery.Application\\Services\\GeneralQueryAppService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:08:01.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

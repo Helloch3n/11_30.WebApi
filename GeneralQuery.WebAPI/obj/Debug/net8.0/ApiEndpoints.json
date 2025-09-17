@@ -1,0 +1,144 @@
+[
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryController",
+    "Method": "ErpQueryAsync",
+    "RelativePath": "api/GeneralQuery/ErpQuery",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "apiResponse",
+        "Type": "GeneralQuery.Application.Dtos.ApiResponse\u00601[[GeneralQuery.Application.Dtos.ErpQueryDto, GeneralQuery.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GeneralQuery.Application.Dtos.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[System.Collections.Generic.Dictionary\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryOptionController",
+    "Method": "AddGeneralFieldActionAsync",
+    "RelativePath": "api/GeneralQueryOption/AddGeneralFieldAction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "generalQueryFieldDto",
+        "Type": "GeneralQuery.Application.Dtos.GeneralQueryFieldDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryOptionController",
+    "Method": "AddGeneralQueryActionAsync",
+    "RelativePath": "api/GeneralQueryOption/AddGeneralQueryAction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "generalQueryActionDto",
+        "Type": "GeneralQuery.Application.Dtos.GeneralQueryActionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryOptionController",
+    "Method": "GetGeneralQueryActionsAsync",
+    "RelativePath": "api/GeneralQueryOption/GetGeneralQueryActions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "typeId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[GeneralQuery.Application.Dtos.GeneralQueryActionDto, GeneralQuery.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryOptionController",
+    "Method": "GetGeneralQueryFieldsAsync",
+    "RelativePath": "api/GeneralQueryOption/GetGeneralQueryFields",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "actionId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[GeneralQuery.Application.Dtos.GeneralQueryFieldDto, GeneralQuery.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GeneralQuery.WebApi.Controllers.GeneralQueryOptionController",
+    "Method": "GetGeneralQueryTypesAsync",
+    "RelativePath": "api/GeneralQueryOption/GetGeneralQueryTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[GeneralQuery.Application.Dtos.GeneralQueryTypeDto, GeneralQuery.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

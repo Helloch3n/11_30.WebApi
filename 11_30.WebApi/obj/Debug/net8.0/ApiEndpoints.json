@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "_11_30.WebApi.Controllers.EJiaController",
+    "Method": "EJiaAutoNewsAsync",
+    "RelativePath": "api/EJia/EJiaAutoNews",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "eJiaDto",
+        "Type": "_11_30.Application.Dtos.EJiaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "_11_30.Application.Dtos.ApiResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "_11_30.WebApi.Controllers.LxController",
+    "Method": "AutoAnswersAsync",
+    "RelativePath": "api/Lx/AutoAnswers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lxAnswerDto",
+        "Type": "_11_30.WebApi.Dto.LxAnswerDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "_11_30.Application.Dtos.ApiResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "_11_30.WebApi.Controllers.QuestionBankController",
+    "Method": "GetQuestionBanks",
+    "RelativePath": "api/QuestionBank/GetQuestionBanks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[_11_30.Application.Dtos.QuestionBankDto, 11_30.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

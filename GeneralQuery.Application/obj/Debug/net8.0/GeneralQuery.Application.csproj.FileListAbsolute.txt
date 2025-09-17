@@ -1,0 +1,17 @@
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Application.deps.json
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Application.dll
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Application.pdb
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Domain.dll
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Infrastructure.dll
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Domain.pdb
+F:\.NET Practice\11_30\GeneralQuery.Application\bin\Debug\net8.0\GeneralQuery.Infrastructure.pdb
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.csproj.AssemblyReference.cache
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.AssemblyInfoInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.AssemblyInfo.cs
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.csproj.CoreCompileInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQ.63D4A057.Up2Date
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.dll
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\refint\GeneralQuery.Application.dll
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\GeneralQuery.Application.pdb
+F:\.NET Practice\11_30\GeneralQuery.Application\obj\Debug\net8.0\ref\GeneralQuery.Application.dll

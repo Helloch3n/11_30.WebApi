@@ -1,0 +1,15 @@
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\bin\Debug\net8.0\GeneralQuery.Infrastructure.deps.json
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\bin\Debug\net8.0\GeneralQuery.Infrastructure.dll
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\bin\Debug\net8.0\GeneralQuery.Infrastructure.pdb
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\bin\Debug\net8.0\GeneralQuery.Domain.dll
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\bin\Debug\net8.0\GeneralQuery.Domain.pdb
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.csproj.AssemblyReference.cache
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.AssemblyInfoInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.AssemblyInfo.cs
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.csproj.CoreCompileInputs.cache
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQ.D9FAEE80.Up2Date
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.dll
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\refint\GeneralQuery.Infrastructure.dll
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\GeneralQuery.Infrastructure.pdb
+F:\.NET Practice\11_30\GeneralQuery.Infrastructure\obj\Debug\net8.0\ref\GeneralQuery.Infrastructure.dll
